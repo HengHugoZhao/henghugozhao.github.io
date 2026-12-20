@@ -2,6 +2,23 @@
 // src/data/publications.js
 export default [
   {
+    id: "codpula-2026",
+    title:
+      "Learning to Couple: Context-Adaptive Joint Denoising for Diffusion Language Models",
+    authors:
+      "Z. Shao, I. Li, <strong>H. Zhao</strong>, K. Lian, G. Van den Broeck, Z. Zeng, A. Liu",
+    venue: "arXiv",
+    year: 2026,
+    thumb: "/codpula.png",
+    project: "https://codd-dllm.github.io/",
+    abstract:
+      "We introduce Codpula, a denoiser that learns how tokens depend on one another as the context changes. It combines a Transformer with a probabilistic circuit so diffusion language models can generate multiple tokens together without extra Transformer passes within a decoding step. Codpula improves the trade-off between accuracy and generation time on math and coding benchmarks.",
+    links: {
+      pdf: "https://openreview.net/pdf?id=yqwY2Zmr0G"
+    },
+    note: ""
+  },
+  {
     id: "probmoe-icml26",
     title:
       "ProbMoE: Differentiable Probabilistic Routing for Mixture-of-Experts",
