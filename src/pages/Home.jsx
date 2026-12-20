@@ -57,7 +57,7 @@ export default function Home() {
               Department of Computer Science
             </a>{" "}
             at the University of Virginia, School of Engineering, where I am a member of the{" "}
-            <a href="https://zzeng.me/lab/" target="_blank" rel="noreferrer">TAKO Lab</a> advised by{" "}
+            <a href="https://takolab.ai" target="_blank" rel="noreferrer">TAKO Lab</a> advised by{" "}
             <a href="https://zzeng.me" target="_blank" rel="noreferrer">Dr. Zhe Zeng</a>.
             My research interests lie in the development of <strong>Trustworthy AI</strong>, with a particular emphasis on{" "}
             <strong>Interpretable Learning</strong> and <strong>Model Explainability</strong>. I am motivated by the challenge
